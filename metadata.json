@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Tycoon",
+  "description": "An advanced interactive business tycoon simulation featuring an isometric city map, supply chain synergies, macroeconomic cycles, live stock trading, rival corporations, R&D trees, executive hiring, and an editable layered SVG brand studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
